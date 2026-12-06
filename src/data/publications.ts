@@ -4,11 +4,26 @@ export const publications: PublicationsType = {
   authorName: `Nikolaos Stathoulopoulos`,
   items: [
     {
+      title: `GeLiFiSH: Recursive LiDAR Keypoint Estimation with Ground and Moving Object Segmentation`,
+      authors: `Nikolaos Stathoulopoulos and George Nikolakopoulos`,
+      year: 2026,
+      venue: `Submitted to IEEE Intelligent Vehicles Symposium (IV), 2027`,
+      comment: `🌟 Code will be open sourced!`,
+      link: `https://arxiv.org/abs/2611.30402`,
+      links: [
+        {
+          label: `arXiv`,
+          url: `https://arxiv.org/abs/2611.30402`
+        }
+      ],
+      featured: false
+    },
+    {
       title: `InLiER: Learning-Free Heterogeneous LiDAR Place Recognition via Intermediate Mixed-Radix Structural Keypoint Tokenization`,
       authors: `Nikolaos Stathoulopoulos and George Nikolakopoulos`,
       year: 2026,
       venue: `IEEE Robotics and Automation Letters (RA-L), vol. 11, no. 10, pp. 11275-11282, 2026`,
-      comment: `🌟 Code released!`,
+      comment: `📢 Will be presented at 🇰🇷 ICRA'27 Seoul`,
       link: `https://github.com/LTU-RAI/InLiER`,
       links: [
         {

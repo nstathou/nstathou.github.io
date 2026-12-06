@@ -6,7 +6,7 @@ export const publicationsFeatured = {
       authors: `Nikolaos Stathoulopoulos and George Nikolakopoulos`,
       year: 2026,
       venue: `IEEE Robotics and Automation Letters (RA-L), vol. 11, no. 10, pp. 11275-11282, 2026`,
-      comment: `🌟 Code released!`,
+      comment: `📢 Will be presented at 🇰🇷 ICRA'27 Seoul`,
       link: `https://github.com/LTU-RAI/InLiER`,
       links: [
         {

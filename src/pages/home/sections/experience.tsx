@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { education } from "@/data/education";
 import { workExperience } from "@/data/workExperience";
 
-const LINKED_TITLE_LABELS = ["EISLAB", "RAI Group"];
+const LINKED_TITLE_LABELS = ["EISLAB", "RAI Group", "SPARO Lab"];
 const LINKED_COMPANY_LABELS = ["SAPHAI AB"];
 const LINKED_EDUCATION_LABELS = ["RAI Group"];
 
@@ -182,6 +182,23 @@ export default function ExperienceSection() {
                   <div className="text-sm">
                     {renderLinkedJobTitle(job.title, job.groupUrl)}
                   </div>
+                  {"host" in job && job.host ? (
+                    <div className="text-sm text-muted-foreground">
+                      Host:{" "}
+                      {"hostUrl" in job && job.hostUrl ? (
+                        <a
+                          href={job.hostUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:underline"
+                        >
+                          {job.host}
+                        </a>
+                      ) : (
+                        job.host
+                      )}
+                    </div>
+                  ) : null}
                 </div>
               </div>
             ))}

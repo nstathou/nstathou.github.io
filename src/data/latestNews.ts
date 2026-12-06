@@ -1,5 +1,15 @@
 export const latestNews = [
   {
+    title: `GeLiFiSH submitted to IEEE Intelligent Vehicles Symposium (IV) 2027 (1st Author). Code will be open sourced!`,
+    date: `Dec 06 2026`,
+    link: `https://arxiv.org/abs/2611.30402`
+  },
+  {
+    title: `Joined SPARO Lab as a visiting PhD student for 4 months.`,
+    date: `Nov 12 2026`,
+    link: `https://sparolab.github.io/`
+  },
+  {
     title: `The code and example scripts of InLiER are now available on the project's GitHub.`,
     date: `Jul 21 2026`,
     link: `https://github.com/LTU-RAI/InLiER`

@@ -1,5 +1,14 @@
 export const workExperience = [
   {
+    title: `Visiting Researcher at SPARO Lab`,
+    company: `Inha University, South Korea`,
+    groupUrl: `https://sparolab.github.io/`,
+    years: `Nov 2026 - Feb 2027`,
+    logo: `/images/inha.png`,
+    host: `Prof. Younggun Cho`,
+    hostUrl: `https://scholar.google.com/citations?user=W5MOKWIAAAAJ&hl=en`
+  },
+  {
     title: `Co-Founder`,
     company: `SAPHAI AB`,
     groupUrl: `https://saphai.se`,
